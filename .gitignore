@@ -1,0 +1,16 @@
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Experiment 2 downloaded large datasets & runtime vector DB
+# (Use `python main.py download_data` to download COCO128 and arXiv PDFs)
+Experiment2/data/
+Experiment2/storage/
+Experiment2/assets/demo_terminal_outputs.txt

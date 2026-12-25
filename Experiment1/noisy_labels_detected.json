@@ -1,0 +1,402 @@
+[
+  {
+    "filename": "n02112137_18078.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "chow, chow chow",
+    "noise_score": 27.422163,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999951
+  },
+  {
+    "filename": "n01753488_7741.JPEG",
+    "annotated_label": "Ibizan hound, Ibizan Podenco",
+    "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "noise_score": 26.237864,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999994
+  },
+  {
+    "filename": "n02490219_6536.JPEG",
+    "annotated_label": "ground beetle, carabid beetle",
+    "true_label": "marmoset",
+    "noise_score": 25.340416,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.954913
+  },
+  {
+    "filename": "n02497673_3518.JPEG",
+    "annotated_label": "Blenheim spaniel",
+    "true_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "noise_score": 25.294807,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.994749
+  },
+  {
+    "filename": "n03854065_64701.JPEG",
+    "annotated_label": "wok",
+    "true_label": "organ, pipe organ",
+    "noise_score": 24.56353,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999998
+  },
+  {
+    "filename": "n02105641_12123.JPEG",
+    "annotated_label": "European fire salamander, Salamandra salamandra",
+    "true_label": "Old English sheepdog, bobtail",
+    "noise_score": 24.543949,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.995025
+  },
+  {
+    "filename": "n02951358_11450.JPEG",
+    "annotated_label": "marmoset",
+    "true_label": "canoe",
+    "noise_score": 23.907194,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999329
+  },
+  {
+    "filename": "n02111277_6971.JPEG",
+    "annotated_label": "organ, pipe organ",
+    "true_label": "Newfoundland, Newfoundland dog",
+    "noise_score": 23.680771,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999312
+  },
+  {
+    "filename": "n01753488_6703.JPEG",
+    "annotated_label": "Newfoundland, Newfoundland dog",
+    "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "noise_score": 23.478268,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999798
+  },
+  {
+    "filename": "n07754684_33567.JPEG",
+    "annotated_label": "European fire salamander, Salamandra salamandra",
+    "true_label": "jackfruit, jak, jack",
+    "noise_score": 22.859526,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.99971
+  },
+  {
+    "filename": "n01818515_8964.JPEG",
+    "annotated_label": "harvestman, daddy longlegs, Phalangium opilio",
+    "true_label": "macaw",
+    "noise_score": 22.169525,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.998394
+  },
+  {
+    "filename": "n01843383_6585.JPEG",
+    "annotated_label": "ptarmigan",
+    "true_label": "toucan",
+    "noise_score": 22.032772,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999756
+  },
+  {
+    "filename": "n03208938_5977.JPEG",
+    "annotated_label": "castle",
+    "true_label": "disk brake, disc brake",
+    "noise_score": 21.811913,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999992
+  },
+  {
+    "filename": "n01796340_20055.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "ptarmigan",
+    "noise_score": 21.645721,
+    "annotated_prob": 0.0,
+    "predicted_prob": 1.0
+  },
+  {
+    "filename": "n07880968_6174.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "burrito",
+    "noise_score": 21.616371,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999425
+  },
+  {
+    "filename": "n02106030_7554.JPEG",
+    "annotated_label": "stingray",
+    "true_label": "collie",
+    "noise_score": 21.462084,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.97547
+  },
+  {
+    "filename": "n03763968_12741.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "military uniform",
+    "noise_score": 21.284105,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.997409
+  },
+  {
+    "filename": "n01774384_3946.JPEG",
+    "annotated_label": "scale, weighing machine",
+    "true_label": "black widow, Latrodectus mactans",
+    "noise_score": 20.730509,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999828
+  },
+  {
+    "filename": "n03633091_5578.JPEG",
+    "annotated_label": "Angora, Angora rabbit",
+    "true_label": "ladle",
+    "noise_score": 20.506966,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.99913
+  },
+  {
+    "filename": "n04141076_42138.JPEG",
+    "annotated_label": "Blenheim spaniel",
+    "true_label": "sax, saxophone",
+    "noise_score": 20.058964,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999737
+  },
+  {
+    "filename": "n02167151_11226.JPEG",
+    "annotated_label": "barn",
+    "true_label": "ground beetle, carabid beetle",
+    "noise_score": 19.869289,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999988
+  },
+  {
+    "filename": "n01773157_1520.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "black and gold garden spider, Argiope aurantia",
+    "noise_score": 19.55917,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999702
+  },
+  {
+    "filename": "n07584110_3022.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "consomme",
+    "noise_score": 19.556063,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999621
+  },
+  {
+    "filename": "n02486261_7715.JPEG",
+    "annotated_label": "parachute, chute",
+    "true_label": "patas, hussar monkey, Erythrocebus patas",
+    "noise_score": 19.505968,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.994887
+  },
+  {
+    "filename": "n01498041_7801.JPEG",
+    "annotated_label": "Ibizan hound, Ibizan Podenco",
+    "true_label": "stingray",
+    "noise_score": 18.163872,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.94823
+  },
+  {
+    "filename": "n04398044_6461.JPEG",
+    "annotated_label": "black widow, Latrodectus mactans",
+    "true_label": "teapot",
+    "noise_score": 17.994282,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999337
+  },
+  {
+    "filename": "n04505470_1694.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "typewriter keyboard",
+    "noise_score": 17.449726,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.998641
+  },
+  {
+    "filename": "n03218198_598.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "dogsled, dog sled, dog sleigh",
+    "noise_score": 17.397545,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999626
+  },
+  {
+    "filename": "n03444034_8415.JPEG",
+    "annotated_label": "Ibizan hound, Ibizan Podenco",
+    "true_label": "go-kart",
+    "noise_score": 17.38699,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999967
+  },
+  {
+    "filename": "n02328150_15419.JPEG",
+    "annotated_label": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "true_label": "Angora, Angora rabbit",
+    "noise_score": 17.305342,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.99993
+  },
+  {
+    "filename": "n03444034_5021.JPEG",
+    "annotated_label": "stingray",
+    "true_label": "go-kart",
+    "noise_score": 17.297073,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999964
+  },
+  {
+    "filename": "n02965783_3501.JPEG",
+    "annotated_label": "black widow, Latrodectus mactans",
+    "true_label": "car mirror",
+    "noise_score": 17.162373,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.99949
+  },
+  {
+    "filename": "n04548362_37677.JPEG",
+    "annotated_label": "bolete",
+    "true_label": "wallet, billfold, notecase, pocketbook",
+    "noise_score": 17.099998,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999854
+  },
+  {
+    "filename": "n04141076_42764.JPEG",
+    "annotated_label": "ptarmigan",
+    "true_label": "sax, saxophone",
+    "noise_score": 16.480047,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.996422
+  },
+  {
+    "filename": "n07753275_1559.JPEG",
+    "annotated_label": "swing",
+    "true_label": "pineapple, ananas",
+    "noise_score": 16.478025,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.977073
+  },
+  {
+    "filename": "n04493381_7677.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "tub, vat",
+    "noise_score": 16.45649,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.993554
+  },
+  {
+    "filename": "n04201297_759.JPEG",
+    "annotated_label": "warthog",
+    "true_label": "shoji",
+    "noise_score": 16.359533,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.916346
+  },
+  {
+    "filename": "n04344873_14045.JPEG",
+    "annotated_label": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "true_label": "studio couch, day bed",
+    "noise_score": 16.132118,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.997923
+  },
+  {
+    "filename": "n03930630_19004.JPEG",
+    "annotated_label": "Old English sheepdog, bobtail",
+    "true_label": "pickup, pickup truck",
+    "noise_score": 15.69285,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.99996
+  },
+  {
+    "filename": "n03095699_26813.JPEG",
+    "annotated_label": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "true_label": "container ship, containership, container vessel",
+    "noise_score": 15.607691,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.999922
+  },
+  {
+    "filename": "n04200800_13215.JPEG",
+    "annotated_label": "black and gold garden spider, Argiope aurantia",
+    "true_label": "shoe shop, shoe-shop, shoe store",
+    "noise_score": 15.539785,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.856696
+  },
+  {
+    "filename": "n04201297_5915.JPEG",
+    "annotated_label": "amphibian, amphibious vehicle",
+    "true_label": "shoji",
+    "noise_score": 15.092115,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.916986
+  },
+  {
+    "filename": "n02397096_923.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "warthog",
+    "noise_score": 14.238033,
+    "annotated_prob": 0.0,
+    "predicted_prob": 0.629777
+  },
+  {
+    "filename": "n03759954_18744.JPEG",
+    "annotated_label": "English springer, English springer spaniel",
+    "true_label": "microphone, mike",
+    "noise_score": 14.047131,
+    "annotated_prob": 1e-06,
+    "predicted_prob": 0.720294
+  },
+  {
+    "filename": "n04372370_15845.JPEG",
+    "annotated_label": "ground beetle, carabid beetle",
+    "true_label": "switch, electric switch, electrical switch",
+    "noise_score": 13.762562,
+    "annotated_prob": 1e-06,
+    "predicted_prob": 0.678751
+  },
+  {
+    "filename": "n07584110_7415.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "consomme",
+    "noise_score": 13.649609,
+    "annotated_prob": 1e-06,
+    "predicted_prob": 0.996846
+  },
+  {
+    "filename": "n04371774_5827.JPEG",
+    "annotated_label": "English springer, English springer spaniel",
+    "true_label": "swing",
+    "noise_score": 13.496288,
+    "annotated_prob": 1e-06,
+    "predicted_prob": 0.977158
+  },
+  {
+    "filename": "n03325584_10680.JPEG",
+    "annotated_label": "ptarmigan",
+    "true_label": "feather boa, boa",
+    "noise_score": 13.455649,
+    "annotated_prob": 1e-06,
+    "predicted_prob": 0.997794
+  },
+  {
+    "filename": "n07754684_18594.JPEG",
+    "annotated_label": "container ship, containership, container vessel",
+    "true_label": "jackfruit, jak, jack",
+    "noise_score": 13.41699,
+    "annotated_prob": 1e-06,
+    "predicted_prob": 0.997989
+  },
+  {
+    "filename": "n04596742_11751.JPEG",
+    "annotated_label": "harvestman, daddy longlegs, Phalangium opilio",
+    "true_label": "wok",
+    "noise_score": 12.715906,
+    "annotated_prob": 3e-06,
+    "predicted_prob": 0.993983
+  }
+]
